@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+<link rel="stylesheet" href="CRUD.CSS">
+    <title>CRUD STSTEM</title>
+</head>
+<body>
+    <div class="crud">
+<div class="head">
+<h2>crud</h2>
+<p>prcouct mamagement ststem</p>
+</div>
+<div class="inputs">
+    <input  placeholder="title" type="text"id="title">
+<div class="price">
+    <input onkeyup="gettotal()"  placeholder="price" id="price" type="number">
+    <input onkeyup="gettotal()"  placeholder="taxes"id="taxes" type="number">
+    <input onkeyup="gettotal()"  placeholder="ads"id="ads" type="number">
+    <input onkeyup="gettotal()"  placeholder="discound"id="discound" type="number">
+    <small id="total"></small>
+</div>
+<input  placeholder="count" type="number"id="count">
+<input  placeholder="categroy" type="text"id="categroy">
+<button id="submit"   >create</button>
+
+
+</div> 
+<div class="outputs"></div>
+<input onkeyup="searchdata(this.value)" type="text"  id="Search" placeholder="Search">
+<div class="btnSearch">
+    <button onclick="getetsearchmood(this.id)" id="seacherTitle">Search By Title</button>
+    <button onclick="getetsearchmood(this.id)" id="seacherCategory">Search By Category</button>
+</div>
+<div id="deleteALL"></div>
+<table>
+    <tr>
+<th>id</th>
+<th>title</th>
+<th>price</th>
+<th>taxes</th>
+<th>ads</th>
+<th>discount</th>
+<th>total</th>
+<th>categroy</th>
+<th>updata</th>
+<th>delete</th>
+    </tr>
+     <tbody id="tbody"> </tbody>
+</table>
+    </div>
+<script src="CRUDS.JS"></script>
+</body>
+</html>
